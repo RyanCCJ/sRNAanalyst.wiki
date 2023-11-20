@@ -50,7 +50,7 @@ sh 22G_analyze.sh
 
 It is recommended to independently compose a suitable workflow for applying preprocessing tool and to use or import the analysis tool accordingly. The two main programs are located in the `src/` directory, namely `srna_preprocess.py` and `srna_analysis.py`. The analysis tool will additionally require two additional modules: `utility.py` and `computation.py`. For detailed usage instructions, please refer to the [doc]().
 
-> [!WARNING]
+> [!NOTE]
 > The examples in this project require approximately **530MB** of disk space. Please ensure you have sufficient space for operations. Alternatively, you can download only the source code and configuration files, then refer to the relevant [doc]() for manual setup.
 
 ## Web Tool
@@ -68,7 +68,7 @@ If you prefer a quick trial, you can explore our [web tool](https://cosbi7.ee.nc
 3. **Database Page:**
 - Includes literature data such as NGS raw-read, reference, and a portion of the nematode target list for reference.
 
-> [!WARNING]
+> [!NOTE]
 > All uploaded data and analysis results will be retained for only **3 days**. Please make sure to record your job ID. If you have additional requirements, consider exploring our [Docker version]().
 
 ## Documentation
@@ -86,7 +86,7 @@ To see full documentation, please check this project's [wiki](https://github.com
 - PyYAML >= 5.3
 - statannot = 0.2.3  
 > [!IMPORTANT]
-> There are some bugs in the `statannot` package. Before usage, please refer to the [doc]() for more details.
+> There are some bugs in the [statannot](https://github.com/webermarcolivier/statannot) package. Before usage, please refer to the [doc]() for more details.
 
 ## LICENSE
 Please refer to our [MIT license](https://github.com/RyanCCJ/sRNAnalyzer/blob/master/LICENSE).
