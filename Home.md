@@ -2,10 +2,10 @@
 A Comprehensive Tool for In-depth Analysis of sRNA-seq Data across Species, Conditions, and Target Genes.
 
 ## Main Features
-#### Universal Preprocessing Tool
+**1. Universal Preprocessing Tool**  
 - Provides a versatile preprocessing tool that seamlessly integrates with various utilities such as Cutadapt and Bowtie, enabling the construction of customized preprocessing workflows.
 
-#### Downstream Analysis Tool
+**2. Downstream Analysis Tool**  
 - Facilitates transcriptome-wide examination of NGS sequences under specific gene lists using several downstream analysis tools.
 
 > [!NOTE]
