@@ -13,24 +13,24 @@ A Comprehensive Tool for In-depth Analysis of sRNA-seq Data across Conditions an
 
 ## Downstream Tools
 1. **Density Distribution:** Enables observation of distribution across different regions, facilitating the comparative analysis of results across different conditions and target genes.  
-   <img src="example/output/analyze/fig/Density_filter.png" width=600 />
+   <img src="https://github.com/RyanCCJ/sRNAanalyzer/blob/master/example/output/analyze/fig/Density_filter.png" width=600 />
 
 2. **Metagene Distribution:** Allows the overlay of target genes for an overview of their collective distribution patterns.  
-   <img src="example/output/analyze/fig/Metagene.png" width=400 />
+   <img src="https://github.com/RyanCCJ/sRNAanalyzer/blob/master/example/output/analyze/fig/Metagene.png" width=400 />
 
 3. **Position Distribution:** Facilitates observation of distribution around specific positions, currently including boundaries and start/stop codons. 
    <table>
    <tr>
-      <td valign="top"><img src="example/output/analyze/fig/Start_Codon.png"/></td>
-      <td valign="top"><img src="example/output/analyze/fig/Stop_Codon.png"/></td>
+      <td valign="top"><img src="https://github.com/RyanCCJ/sRNAanalyzer/blob/master/example/output/analyze/fig/Start_Codon.png"/></td>
+      <td valign="top"><img src="https://github.com/RyanCCJ/sRNAanalyzer/blob/master/example/output/analyze/fig/Stop_Codon.png"/></td>
    </tr>
    </table>
 
 4. **Fold-change Plot:** Permits the examination of the magnitude of changes between two conditions within different regions.  
-   <img src="example/output/analyze/fig/Fold_Change.png" width=600 />
+   <img src="https://github.com/RyanCCJ/sRNAanalyzer/blob/master/example/output/analyze/fig/Fold_Change.png" width=600 />
 
 5. **Scatter Plot:** Enables the observation of the relative distribution of two conditions within different regions.  
-   <img src="example/output/analyze/fig/Scatter.png" width=600 />
+   <img src="https://github.com/RyanCCJ/sRNAanalyzer/blob/master/example/output/analyze/fig/Scatter.png" width=600 />
 
 ## Getting Start
 ```sh
